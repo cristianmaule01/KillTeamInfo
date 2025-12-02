@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kill Team: 2025 Condensed Reference</title>
+<style>
+    @media print {
+        @page { size: A4; margin: 8mm; }
+        body { -webkit-print-color-adjust: exact; }
+        .page-break { page-break-before: always; break-before: always; }
+    }
+    body {
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        color: #111;
+        line-height: 1.2;
+        font-size: 9pt;
+        margin: 0;
+        padding: 0;
+    }
+    .container { width: 100%; max-width: 195mm; margin: 0 auto; }
+    
+    h2 { 
+        background-color: #333; 
+        color: #fff; 
+        font-size: 10pt; 
+        padding: 3px 6px; 
+        margin: 8px 0 4px 0; 
+        text-transform: uppercase; 
+        font-weight: 700; 
+        border-left: 4px solid #d35400;
+    }
+    h3 { 
+        color: #d35400; 
+        font-size: 9pt; 
+        margin: 6px 0 2px 0; 
+        text-transform: uppercase; 
+        border-bottom: 1px solid #ccc; 
+    }
+
+    .columns { display: flex; gap: 15px; }
+    .col { flex: 1; }
+    
+    ul, ol { margin: 0; padding-left: 15px; margin-bottom: 3px; }
+    li { margin-bottom: 2px; }
+    .note { font-style: italic; color: #555; font-size: 8pt; display: block; margin-top:1px; }
+    .alert { color: #c0392b; font-weight: bold; }
+    
+    table { width: 100%; border-collapse: collapse; margin-top: 3px; font-size: 8.5pt; }
+    th, td { border: 1px solid #999; padding: 4px; text-align: left; vertical-align: top; }
+    th { background-color: #eee; font-weight: bold; }
+    
+    .action-box { 
+        border: 1px solid #333; 
+        padding: 4px; 
+        border-radius: 3px; 
+        background: #fafafa; 
+        margin-bottom: 3px; 
+        page-break-inside: avoid;
+    }
+    .action-title { font-weight: bold; text-transform: uppercase; display: flex; justify-content: space-between; border-bottom: 1px solid #ccc; padding-bottom: 1px; margin-bottom: 2px;}
+    .ap-cost { background: #f39c12; color: white; padding: 1px 4px; border-radius: 2px; font-size: 8pt; font-weight: bold; }
+
+    .step-box {
+        border: 1px solid #999;
+        background: #fafafa;
+        padding: 4px;
+        margin-bottom: 4px;
+        border-radius: 3px;
+        page-break-inside: avoid;
+    }
+    .step-num { font-weight: bold; background: #333; color: #fff; padding: 1px 4px; border-radius: 50%; font-size: 8pt; margin-right: 3px; }
+    
+    .border-blue { border-left: 4px solid #2980b9; }
+    .border-green { border-left: 4px solid #27ae60; }
+    .border-purple { border-left: 4px solid #8e44ad; }
+    .border-red { border-left: 4px solid #c0392b; }
+    
+    .compact { margin: 2px 0; padding: 2px; }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Game Setup</h2>
+    <div class="columns">
+        <div class="col">
+            <h3>1. Determine Mission & Map</h3>
+            <ul>
+                <li><strong>Select Mission:</strong> Draw 1 Crit Op Card.</li>
+                <li><strong>Killzone:</strong> Set up terrain exactly as shown on Mission Map card.</li>
+                <li><strong>Objectives:</strong> Place objective markers on the floor as indicated.</li>
+            </ul>
+
+            <h3>2. Muster Kill Team</h3>
+            <ul>
+                <li><strong>Select Operatives:</strong> Choose operatives from Roster.</li>
+                <li><strong>Select Equipment:</strong> Up to <strong>4 items</strong> total.
+                    <span class="note">Portable Barricades are free (don't count toward limit).</span>
+                </li>
+            </ul>
+
+            <h3>3. Determine Sides & Zones</h3>
+            <ul>
+                <li><strong>Roll Off:</strong> Winner chooses <strong>ATTACKER</strong> or <strong>DEFENDER</strong>.</li>
+                <li><strong>Drop Zones:</strong> ATTACKER picks first, DEFENDER takes remaining.</li>
+            </ul>
+        </div>
+        <div class="col">
+            <h3>4. Select Ops (Secret Strategy)</h3>
+            <ul>
+                <li><strong>Select Tac Op:</strong> Secretly pick <strong>ONE</strong> from your Archetype.
+                    <span class="note">Reveal only when scoring (or at battle end).</span>
+                </li>
+                <li><strong>Select Primary Op:</strong> Secretly choose Crit Op, Kill Op, or Tac Op as Primary.
+                    <span class="note">Primary Op VP x1.5 at battle end (round up).</span>
+                </li>
+            </ul>
+
+            <h3>5. Deploy Kill Team</h3>
+            <ul>
+                <li><strong>Place Equipment:</strong> If equipped, place Portable Barricades, Ladders, etc. first.
+                    <span class="note">Must be wholly within your territory, cannot be on terrain features.</span></li>
+                <li><strong>Deploy in Thirds:</strong> DEFENDER deploys up to 1/3 of operatives, then ATTACKER deploys up to 1/3, alternating until all deployed.
+                    <span class="note">All operatives must be wholly within Drop Zone.</span></li>
+                <li><strong>Orders:</strong> All operatives start with CONCEAL orders by default.</li>
+            </ul>
+        </div>
+    </div>
+
+    <h3>6. Scouting Step (Turn 1 Initiative)</h3>
+    <table>
+        <tr>
+            <th width="15%">Option</th>
+            <th width="65%">Effect</th>
+            <th width="20%">Beats</th>
+        </tr>
+        <tr>
+            <td><strong>Equip</strong></td>
+            <td>Select <strong>1 additional Equipment</strong> for a friendly operative. <span class="note">(No duplicates on same operative).</span></td>
+            <td><strong>Ploy</strong></td>
+        </tr>
+        <tr>
+            <td><strong>Ploy</strong></td>
+            <td>First Strategy Phase: activate <strong>one Strategic Ploy for 0CP</strong>.</td>
+            <td><strong>Reposition</strong></td>
+        </tr>
+        <tr>
+            <td><strong>Reposition</strong></td>
+            <td>One operative in Drop Zone gets free <strong>Reposition</strong>. <span class="note">(Move up to M, end within 3" of Drop Zone).</span></td>
+            <td><strong>Equip</strong></td>
+        </tr>
+    </table>
+    <div class="compact" style="background:#f0f0f0; padding:3px; border:1px solid #ccc;">
+        <strong>Resolution:</strong> If numbers are different, the winner (see "Beats") takes Initiative. If numbers are the same, Roll Off for Initiative.
+    </div>
+
+    <h2>Turn Structure (4 Turning Points)</h2>
+    <div style="border: 2px solid #333; padding: 6px; border-radius: 4px;">
+        <strong>1. INITIATIVE PHASE:</strong> Ready all operatives. Determine Initiative (Roll off from Turn 2).<br>
+        <strong>2. STRATEGY PHASE:</strong> Generate CP (1 each, +1 for non-Initiative). Play Strategic Ploys alternating.<br>
+        <strong>3. FIREFIGHT PHASE:</strong> Alternate activating ready operatives. Select Order and perform actions.<br>
+        <strong>4. END PHASE:</strong> Score Victory Points (Max 6VP per Op category per TP). Reset tokens.
+    </div>
+
+    <h2>Universal Actions</h2>
+    <div class="action-box">
+        <div class="action-title"><span>REPOSITION</span> <span class="ap-cost">1 AP</span></div>
+        Move up to <strong>M</strong> characteristic in straight line increments of 1" (rounding up). <span class="note">Cannot move within Engagement Range (1") unless already there. Cannot use if performed Charge or Fall Back.</span>
+    </div>
+    <div class="action-box">
+        <div class="action-title"><span>DASH</span> <span class="ap-cost">1 AP</span></div>
+        Move up to <strong>3"</strong>. <span class="note">Cannot be used to Climb. Cannot use if performed Charge (but CAN be used after Fall Back).</span>
+    </div>
+    <div class="action-box">
+        <div class="action-title"><span>CHARGE</span> <span class="ap-cost">1 AP</span></div>
+        Move up to <strong>M + 2"</strong>. <span class="note">Must finish within Engagement Range of an enemy. Requires ENGAGE order.</span>
+    </div>
+    <div class="action-box">
+        <div class="action-title"><span>FALL BACK</span> <span class="ap-cost">2 AP</span></div>
+        Move up to <strong>M</strong>. Only usable if starting within Engagement Range of an enemy. <span class="note">Must finish outside of Engagement Range.</span>
+    </div>
+    <div class="action-box">
+        <div class="action-title"><span>SHOOT</span> <span class="ap-cost">1 AP</span></div>
+        Attacker rolls Attack dice vs Defender Defence dice. <span class="note">Cannot use if Concealed (unless Silent weapon). Cannot use if within Engagement Range of an enemy.</span>
+    </div>
+    <div class="action-box">
+        <div class="action-title"><span>FIGHT</span> <span class="ap-cost">1 AP</span></div>
+        Both players roll Attack dice. Alternate resolving hits. <strong>Strike:</strong> Deal damage. <strong>Parry:</strong> Discard one enemy hit.
+    </div>
+    <div class="action-box">
+        <div class="action-title"><span>PICK UP / PLACE DOWN</span> <span class="ap-cost">1 AP</span></div>
+        Take control of a marker you control (Pick Up). Place a carried marker within your Engagement Range (Place Down). Cannot Pick Up if in enemy Engagement Range.
+    </div>
+
+    <div class="action-box" style="border: 2px solid #d35400;">
+        <div class="action-title"><span>COUNTERACT</span> <span class="ap-cost">Special</span></div>
+        Used when you have no Ready operatives left, but opponent does. Select an Expended friendly operative with <strong>Engage</strong> order. It performs <strong>1 Action</strong> (Movement limited to max 2"). Limit: Once per operative per Turning Point.
+    </div>
+</div>
+
+<div class="page-break"></div>
+
+<div class="container">
+    <h2>Universal Equipment</h2>
+    <div class="action-box">
+        <div class="action-title">PORTABLE BARRICADE</div>
+        Light terrain feature (2" x 4" rectangle). Place during deployment within 6" of Drop Zone edge. Cannot be placed on existing terrain. Provides Cover. Free equipment (doesn't count toward 4-item limit).
+    </div>
+    <div class="action-box">
+        <div class="action-title">FRAG GRENADE</div>
+        <span style="background-color: #f39c12; color: white; padding: 1px 4px; border-radius: 2px; font-weight: bold;">Action (1 AP):</span> Range 6". Select point within range and line of sight. All operatives within 2" of point suffer attack: 4 dice, 4+ hit, 3/4 damage. Cannot be used if Concealed. Requires ENGAGE order. One use only.
+    </div>
+    <div class="action-box">
+        <div class="action-title">KRAK GRENADE</div>
+        <span style="background-color: #f39c12; color: white; padding: 1px 4px; border-radius: 2px; font-weight: bold;">Action (1 AP):</span> Range 6". Select target operative within range and line of sight. Attack: 4 dice, 4+ hit, 4/5 damage, Piercing 1. Cannot be used if Concealed. Requires ENGAGE order. One use only.
+    </div>
+    <div class="action-box">
+        <div class="action-title">SMOKE GRENADE</div>
+        <span style="background-color: #f39c12; color: white; padding: 1px 4px; border-radius: 2px; font-weight: bold;">Action (1 AP):</span> Range 6". Place 3" diameter smoke cloud at target point within range. Blocks line of sight through the cloud. Remains until end of current Turning Point. One use only.
+    </div>
+    <div class="action-box">
+        <div class="action-title">STUN GRENADE</div>
+        <span style="background-color: #f39c12; color: white; padding: 1px 4px; border-radius: 2px; font-weight: bold;">Action (1 AP):</span> Range 6". All operatives within 2" of target point must pass Initiative test (roll D6, pass on 4+) or become Stunned. Stunned operatives lose 1 AP from their next activation. Cannot be used if Concealed. One use only.
+    </div>
+    <div class="action-box">
+        <div class="action-title">MEDIPACK</div>
+        <span style="background-color: #f39c12; color: white; padding: 1px 4px; border-radius: 2px; font-weight: bold;">Action (1 AP):</span> Target friendly operative within 1". Restore D3 wounds (cannot exceed starting wounds). Cannot target same operative twice per battle. Cannot be used on Incapacitated operatives. One use only.
+    </div>
+    <div class="action-box">
+        <div class="action-title">SCANNER</div>
+        <span style="background-color: #f39c12; color: white; padding: 1px 4px; border-radius: 2px; font-weight: bold;">Action (1 AP):</span> Select point within 6" and line of sight. All Concealed enemy operatives within 3" of that point become Engaged until end of current Turning Point. Does not require line of sight to affected operatives. One use only.
+    </div>
+    <div class="action-box">
+        <div class="action-title">LADDERS</div>
+        Light terrain feature (1" x 6" rectangle). Place during deployment within your territory. Cannot be placed on existing terrain. Allows climbing without penalty - climbing costs 1" per 1" climbed instead of normal climbing rules (minimum 2").
+    </div>
+    <div class="action-box">
+        <div class="action-title">COMM ARRAY</div>
+        <span style="background-color: #f39c12; color: white; padding: 1px 4px; border-radius: 2px; font-weight: bold;">Action (1 AP):</span> Select friendly operative anywhere on killzone. That operative immediately gains 1 additional AP for their next activation. Cannot target same operative twice per battle. One use only.
+    </div>
+    <div class="action-box">
+        <div class="action-title">BREACHING CHARGE</div>
+        <span style="background-color: #f39c12; color: white; padding: 1px 4px; border-radius: 2px; font-weight: bold;">Action (1 AP):</span> Target Light terrain feature within 1". That terrain feature is destroyed and removed from the killzone. Cannot target Heavy terrain or Vantage Points. One use only.
+    </div>
+
+    <h2>Combat Sequences</h2>
+    <div class="columns">
+        <div class="col">
+            <h3>Shooting Sequence</h3>
+            <div class="step-box">
+                <span class="step-num">1</span> <strong>Select Target:</strong> Must be a Valid Target (see rules below). Cannot shoot into an enemy that has friendly operatives within its Engagement Range (1").
+            </div>
+            <div class="step-box">
+                <span class="step-num">2</span> <strong>Roll Attacks:</strong> Roll dice equal to weapon's Atk stat. Hit: Result >= Hit stat. Crit: Result is a 6. Fail: Result is a 1 (or < Hit stat).
+            </div>
+            <div class="step-box">
+                <span class="step-num">3</span> <strong>Roll Defence:</strong> Defender rolls 3 Defence dice. Save: Result >= Save stat. Crit Save: Result is a 6.
+                <div style="margin-top:3px; padding:2px; background:#e8f8f5; border:1px dashed #2ecc71;">
+                    <strong>Cover Bonus:</strong> If in Cover, Defender may retain 1 Normal Save automatically without rolling it.
+                </div>
+            </div>
+            <div class="step-box">
+                <span class="step-num">4</span> <strong>Resolve Hits:</strong> Defender allocates Saves to cancel Hits: 1 Normal Save blocks 1 Normal Hit. 2 Normal Saves can block 1 Critical Hit. 1 Critical Save blocks 1 Normal Hit OR 1 Critical Hit.
+            </div>
+            <div class="step-box">
+                <span class="step-num">5</span> <strong>Inflict Damage:</strong> Unblocked hits deal damage (Normal / Crit).
+            </div>
+        </div>
+
+        <div class="col">
+            <h3>Fight Sequence</h3>
+            <div class="step-box">
+                <span class="step-num">1</span> <strong>Roll Attacks (Both Players):</strong> Both select Melee weapons. Both roll dice equal to Atk stat. Hit: Result >= Hit stat. Crit: Result is a 6.
+            </div>
+            <div class="step-box">
+                <span class="step-num">2</span> <strong>Resolve Hits (Alternate):</strong> Starting with the Attacker, alternate resolving 1 success at a time:<br><br>
+                <strong>A. STRIKE:</strong> Inflict damage immediately (Normal or Crit).<br><br>
+                <strong>B. PARRY:</strong> Use your die to cancel an opponent's unresolved hit. Normal blocks Normal. Crit blocks Normal OR Crit.
+            </div>
+            <div class="step-box">
+                <span class="step-num">3</span> <strong>End:</strong> Stops when one operative is Incapacitated or no successes remain.
+            </div>
+        </div>
+    </div>
+
+    <div class="step-box" style="border-color:#333; margin-top: 8px;">
+        <strong>Command Re-Roll (1 CP):</strong> Use after rolling attack or defence dice. Re-roll one of those dice.
+    </div>
+</div>
+
+<div class="page-break"></div>
+
+<div class="container">
+    <h2>Weapon Special Rules</h2>
+    <table>
+        <tr><td width="18%"><strong>Accurate x</strong></td><td>Retain up to <strong>x</strong> attack dice as normal successes without rolling. Max Accurate 2.</td></tr>
+        <tr><td><strong>Balanced</strong></td><td>Re-roll one attack die.</td></tr>
+        <tr><td><strong>Blast x"</strong></td><td>Primary target + all operatives within <strong>x"</strong> of Primary are Secondary targets.</td></tr>
+        <tr><td><strong>Brutal</strong></td><td>Opponent can only Parry with Critical Hits.</td></tr>
+        <tr><td><strong>Ceaseless</strong></td><td>Re-roll any results of 1.</td></tr>
+        <tr><td><strong>Devastating x</strong></td><td>Each retained Crit inflicts <strong>x</strong> Mortal Wounds + normal damage.</td></tr>
+        <tr><td><strong>Heavy</strong></td><td>Cannot shoot if moved >Dash. Cannot move >Dash after shooting.</td></tr>
+        <tr><td><strong>Hot</strong></td><td>After shooting, roll D6. If <Hit stat, take Damage = Roll x2.</td></tr>
+        <tr><td><strong>Lethal x+</strong></td><td>Results of <strong>x+</strong> are Critical Hits.</td></tr>
+        <tr><td><strong>Piercing x</strong></td><td>Defender rolls <strong>x</strong> fewer Defence dice.</td></tr>
+        <tr><td><strong>Punishing</strong></td><td>If retain Crits, retain one failed roll as Normal hit.</td></tr>
+        <tr><td><strong>Relentless</strong></td><td>Re-roll <strong>any</strong> attack dice.</td></tr>
+        <tr><td><strong>Rending</strong></td><td>If retain Crits, turn one Normal hit into Crit.</td></tr>
+        <tr><td><strong>Saturate</strong></td><td>Defender cannot retain Cover saves (must roll all).</td></tr>
+        <tr><td><strong>Seek Light</strong></td><td>Target cannot benefit from Light Cover. Heavy Cover still works.</td></tr>
+        <tr><td><strong>Severe</strong></td><td>If roll NO Crits, change one Normal hit into Crit.</td></tr>
+        <tr><td><strong>Shock</strong></td><td>First Crit Strike: discard one opponent's Normal hit.</td></tr>
+        <tr><td><strong>Silent</strong></td><td>Can Shoot while Concealed.</td></tr>
+        <tr><td><strong>Stun</strong></td><td>If retain Crits, subtract 1 from target's APL.</td></tr>
+        <tr><td><strong>Torrent x"</strong></td><td>Select primary + any valid targets within <strong>x"</strong> of primary.</td></tr>
+    </table>
+
+    <h2>Damage States</h2>
+    <div class="columns" style="align-items: stretch;">
+        <div class="col">
+            <div class="action-box" style="height: 100%; padding: 2px;">
+                <div class="action-title">WOUNDED</div>
+                Fewer than starting Wounds.
+            </div>
+        </div>
+        <div class="col">
+            <div class="action-box" style="height: 100%; padding: 2px;">
+                <div class="action-title">INJURED</div>
+                Fewer than <strong>Half</strong> starting Wounds.<br>
+                <span class="alert">• -2" to Move stat.</span><br>
+                <span class="alert">• Worsen Hit stat by 1 (e.g., 3+ becomes 4+).</span>
+            </div>
+        </div>
+        <div class="col">
+            <div class="action-box" style="height: 100%; padding: 2px;">
+                <div class="action-title">INCAPACITATED</div>
+                0 Wounds. Remove model.
+            </div>
+        </div>
+    </div>
+
+    <h2>Line of Sight & Terrain</h2>
+    <div class="columns">
+        <div class="col">
+            <h3>LoS Rules</h3>
+            <div class="step-box">
+                <span class="step-num">1</span> <strong>VISIBILITY:</strong> Unobstructed 1mm line from Head to any part of target model?
+            </div>
+            <div class="step-box">
+                <span class="step-num">2</span> <strong>OBSCURED:</strong> Cover Line crosses HEAVY terrain >2" from target?
+            </div>
+            <div class="step-box">
+                <span class="step-num">3</span> <strong>COVER:</strong> Target within 1" of terrain crossing Cover Line? Auto-retain 1 Normal Save.
+            </div>
+
+            <h3>Movement</h3>
+            <ul>
+                <li><strong>Climbing:</strong> Within 1" horizontal. Measure vertical, round UP. Min 2".</li>
+                <li><strong>Dropping:</strong> Ignore first 2" vertical. Repeatable.</li>
+                <li><strong>Jumping:</strong> Up to 4" horizontal between terrain.</li>
+            </ul>
+        </div>
+
+        <div class="col">
+            <h3>Terrain Traits</h3>
+            <div class="action-box">
+                <strong>HEAVY:</strong> Provides Cover. Can Obscure (if >2" away).
+            </div>
+            <div class="action-box">
+                <strong>LIGHT:</strong> Provides Cover. Does NOT Obscure.
+            </div>
+            <div class="action-box">
+                <strong>VANTAGE POINT:</strong> High ground (2"+).<br>
+                vs ENGAGE in cover: +Accurate 1<br>
+                vs CONCEAL in Light Cover: treat as Engage
+            </div>
+            <div class="action-box">
+                <strong>EXPOSED:</strong> No Cover protection.
+            </div>
+
+            <h3>Valid Targets</h3>
+            <table>
+                <tr><th>Order</th><th>Requirement</th></tr>
+                <tr><td><strong>ENGAGE</strong></td><td>Visible + Not Obscured</td></tr>
+                <tr><td><strong>CONCEAL</strong></td><td>Visible + Not Obscured + Not in Cover</td></tr>
+            </table>
+        </div>
+    </div>
+
+    <h2>Scoring (The 3 Ops)</h2>
+    <div style="background:#fff3cd; padding:3px; margin-bottom:4px; border:1px solid #f39c12; font-size:8pt;">
+        <strong>PRIMARY BONUS:</strong> At battle end, Primary Op category x1.5 (round up).
+    </div>
+    <div class="columns">
+        <div class="col">
+            <div class="action-box" style="border-left: 4px solid #2980b9;">
+                <strong>1. CRIT OP:</strong> Mission objectives. Max 6 VP.
+            </div>
+            <div class="action-box" style="border-left: 4px solid #c0392b;">
+                <strong>2. KILL OP:</strong> Casualties. Kill Grade +1VP if higher %. Max 6 VP.
+            </div>
+        </div>
+        <div class="col">
+            <div class="action-box" style="border-left: 4px solid #8e44ad;">
+                <strong>3. TAC OP:</strong> Secret objective. Reveal when scoring. Max 6 VP.
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="page-break"></div>
+
+<div class="container">
+    <h2 style="margin: 4px 0 2px 0;">Crit Ops</h2>
+    <div class="columns">
+        <div class="col">
+            <div class="action-box" style="margin-bottom: 2px; padding: 3px;">
+                <div class="action-title">1. SECURE</div>
+                <span style="background-color: #f39c12; color: white; padding: 1px 4px; border-radius: 2px; font-weight: bold;">Action (1 AP):</span> Objective becomes Secured. <span class="note">Not TP1, not if enemy in Engagement Range.</span><br>
+                <strong>Score (TP 2-4):</strong> 1VP if any Secured + 1VP if more than opponent.
+            </div>
+            <div class="action-box" style="margin-bottom: 2px; padding: 3px;">
+                <div class="action-title">2. LOOT</div>
+                <span style="background-color: #f39c12; color: white; padding: 1px 4px; border-radius: 2px; font-weight: bold;">Action (1 AP):</span> Remove Loot token, operative carries it. <span class="note">Not TP1. Max 1 per objective.</span><br>
+                <strong>Score (End):</strong> 2VP per token + 1VP if more than opponent.
+            </div>
+            <div class="action-box" style="margin-bottom: 2px; padding: 3px;">
+                <div class="action-title">3. TRANSMISSION</div>
+                <span style="background-color: #f39c12; color: white; padding: 1px 4px; border-radius: 2px; font-weight: bold;">Action (1 AP):</span> Objective Transmitting until next TP. <span class="note">Not TP1, not if enemy in Engagement Range.</span><br>
+                <strong>Score (TP 2-4):</strong> 1VP per Transmitting (max 2VP/TP).
+            </div>
+        </div>
+        <div class="col">
+            <div class="action-box" style="margin-bottom: 2px; padding: 3px;">
+                <div class="action-title">4. UPLOAD</div>
+                <span style="background-color: #f39c12; color: white; padding: 1px 4px; border-radius: 2px; font-weight: bold;">Action (1 AP):</span> +1 Upload Point (remove enemy points first). <span class="note">Not TP1.</span><br>
+                <strong>Score (TP 2-4):</strong> VP = Upload Points on controlled objectives. Remove after scoring.
+            </div>
+            <div class="action-box" style="margin-bottom: 2px; padding: 3px;">
+                <div class="action-title">5. INTEL</div>
+                <strong>Setup:</strong> 1 Intel Token per objective.<br>
+                <span style="background-color: #f39c12; color: white; padding: 1px 4px; border-radius: 2px; font-weight: bold;">Connect (1 AP):</span> +1 Intel Token to controlled objective.<br>
+                <span style="background-color: #f39c12; color: white; padding: 1px 4px; border-radius: 2px; font-weight: bold;">Extract (1 AP):</span> Remove tokens, operative carries.<br>
+                <strong>Score (End):</strong> 1VP per carried token.
+            </div>
+            <div class="action-box" style="margin-bottom: 2px; padding: 3px;">
+                <div class="action-title">6. COORDINATES</div>
+                <span style="background-color: #f39c12; color: white; padding: 1px 4px; border-radius: 2px; font-weight: bold;">Action (1 AP):</span> +1 Coordinate Point. <span class="note">Not TP1.</span><br>
+                <strong>Score (TP 2-4):</strong> 1VP per objective where you have more points (max 2VP/TP).
+            </div>
+        </div>
+    </div>
+
+    <h2 style="margin: 4px 0 2px 0;">Tac Ops by Archetype</h2>
+    <div class="columns">
+        <div class="col">
+            <h2 class="border-red" style="margin: 4px 0 2px 0; font-size: 9pt;">SEEK & DESTROY</h2>
+            <div class="action-box" style="margin-bottom: 2px; padding: 3px;">
+                <div class="action-title">HEADHUNTER</div>
+                <strong>End of Battle:</strong> 1VP if enemy LEADER incapacitated + 1VP if Leader incapacitated by friendly operative in TP where Leader had not yet activated.
+            </div>
+            <div class="action-box" style="margin-bottom: 2px; padding: 3px;">
+                <div class="action-title">ROUT</div>
+                <strong>End of Battle:</strong> 1VP if enemy Broken (more than half incapacitated) + 1VP if enemy Shattered (more than 75% incapacitated).
+            </div>
+            <div class="action-box" style="margin-bottom: 2px; padding: 3px;">
+                <div class="action-title">EXECUTIONER</div>
+                <strong>Start of Turn:</strong> Secretly record one enemy operative.<br>
+                <strong>End of Turn:</strong> 1VP if that enemy incapacitated by designated "Executioner" operative. Score again if achieved in subsequent turn (select new target).
+            </div>
+
+            <h2 class="border-green" style="margin: 4px 0 2px 0; font-size: 9pt;">RECON</h2>
+            <div class="action-box" style="margin-bottom: 2px; padding: 3px;">
+                <div class="action-title">FLANK</div>
+                <strong>Reveal:</strong> End of TP 1 or later.<br>
+                <strong>Condition:</strong> Friendly operatives wholly within opponent's territory and within 6" of Killzone Edge. 1VP if achieved + 1VP if achieved on both Left and Right flanks (or achieved again in later turn).
+            </div>
+            <div class="action-box" style="margin-bottom: 2px; padding: 3px;">
+                <div class="action-title">RETRIEVAL</div>
+                <span style="background-color: #f39c12; color: white; padding: 1px 4px; border-radius: 2px; font-weight: bold;">Action (1 AP):</span> Operative within 1" of opponent's Drop Zone edge picks up token.<br>
+                <strong>End of Battle:</strong> 1VP if you possess token + 1VP if token within your Drop Zone.
+            </div>
+            <div class="action-box" style="margin-bottom: 2px; padding: 3px;">
+                <div class="action-title">VANTAGE</div>
+                <strong>End of Turn:</strong> 1VP if you control Vantage Point inside enemy territory. Score again if achieved in subsequent turn.
+            </div>
+        </div>
+
+        <div class="col">
+            <h2 class="border-blue" style="margin: 4px 0 2px 0; font-size: 9pt;">SECURITY</h2>
+            <div class="action-box" style="margin-bottom: 2px; padding: 3px;">
+                <div class="action-title">SECURE CENTRE LINE</div>
+                <strong>End of Turn (TP 2+):</strong> 1VP if total APL of friendly operatives within 6" of Centre Line greater than Enemy APL. Score again if achieved in subsequent turn.
+            </div>
+            <div class="action-box" style="margin-bottom: 2px; padding: 3px;">
+                <div class="action-title">CENTRAL CONTROL</div>
+                <strong>End of Turn:</strong> 1VP if you control the Central Objective marker. Score again if achieved in subsequent turn.
+            </div>
+            <div class="action-box" style="margin-bottom: 2px; padding: 3px;">
+                <div class="action-title">PROTECT ASSETS</div>
+                <strong>End of Turn:</strong> 1VP if 2 or more enemy operatives incapacitated while within 6" of objective marker you controlled. Score again if achieved in subsequent turn.
+            </div>
+
+            <h2 class="border-purple" style="margin: 4px 0 2px 0; font-size: 9pt;">INFILTRATION</h2>
+            <div class="action-box" style="margin-bottom: 2px; padding: 3px;">
+                <div class="action-title">BEHIND ENEMY LINES</div>
+                <strong>End of Turn:</strong> 1VP if 2+ friendly operatives wholly within enemy Drop Zone OR 1VP if 1 friendly operative wholly within enemy Drop Zone (only if TP4).
+            </div>
+            <div class="action-box" style="margin-bottom: 2px; padding: 3px;">
+                <div class="action-title">IMPLANT</div>
+                <span style="background-color: #f39c12; color: white; padding: 1px 4px; border-radius: 2px; font-weight: bold;">Action (1 AP):</span> Operative in enemy territory implants beacon (3 max).<br>
+                <strong>End of Battle:</strong> 1VP for having implanted 2 beacons + 1VP for having implanted 3 beacons.
+            </div>
+            <div class="action-box" style="margin-bottom: 2px; padding: 3px;">
+                <div class="action-title">WIRE TAP</div>
+                <span style="background-color: #f39c12; color: white; padding: 1px 4px; border-radius: 2px; font-weight: bold;">Action (1 AP):</span> Operative within 1" of enemy Killzone Edge taps the line.<br>
+                <strong>End of Battle:</strong> 1VP if action performed once + 1VP if action performed twice (by different operatives).
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
